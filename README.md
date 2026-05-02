@@ -9,15 +9,13 @@
 <!-- https://github.com/sriharikapu -->
 <!-- https://github.com/uannabi -->
 
-<div style="display:flex">
- 
+<div style="display: flex; justify-content: space-between;">
   <span>Hi, I’m Gerard!</span>
 
   <!-- Icons gotten from https://www.svgrepo.com/vectors/linkedin/ -->
-  
   <div>
     <a href="https://discord.com/users/255388221943447552">
-      <img align="right" alt="Gerard Portfolio" width="32px" src="https://raw.githubusercontent.com/braydonwang/braydonwang/main/discord.svg" />
+      <img align="right" alt="Gerard Portfolio" width="12px" src="https://raw.githubusercontent.com/braydonwang/braydonwang/main/discord.svg" />
     </a>
     <a href="www.linkedin.com/in/gerard-van-schie-6263b4215">
       <img align="right" alt="Gerards LinkedIn" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />
