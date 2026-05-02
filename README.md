@@ -1,4 +1,33 @@
-# Welcome to my GitHub profile!
+<!-- Example projects https://github.com/abhisheknaiidu/awesome-github-profile-readme -->
+
+<!-- Example projects https://github.com/coderjojo/creative-profile-readme -->
+<!-- https://github.com/braydonwang -->
+<!-- https://github.com/clcmo -->
+<!-- https://github.com/chinmay29hub -->
+<!-- https://github.com/Furkan-Gulsen -->
+<!-- https://github.com/JoykishanSharma -->
+<!-- https://github.com/sriharikapu -->
+<!-- https://github.com/uannabi -->
+
+<div style="display:flex">
+ 
+  <span>Hi, I’m Gerard!</span>
+
+  <!-- Icons gotten from https://www.svgrepo.com/vectors/linkedin/ -->
+  
+  <div>
+    <a href="https://discord.com/users/255388221943447552">
+      <img align="right" alt="Gerard Portfolio" width="32px" src="https://raw.githubusercontent.com/braydonwang/braydonwang/main/discord.svg" />
+    </a>
+    <a href="www.linkedin.com/in/gerard-van-schie-6263b4215">
+      <img align="right" alt="Gerards LinkedIn" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />
+    </a>
+    <a href="mailto: gjvschie@outlook.com">
+      <img align="right" alt="Gerards Email" width="32px" src="https://raw.githubusercontent.com/braydonwang/braydonwang/main/mail.png" />
+    </a>
+  </div>
+</div>
+
 
 ## What I'm passionate about
 
