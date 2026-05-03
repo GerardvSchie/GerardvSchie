@@ -8,23 +8,29 @@
 <!-- https://github.com/JoykishanSharma -->
 <!-- https://github.com/sriharikapu -->
 <!-- https://github.com/uannabi -->
+<!-- Good proj readme example https://github.com/Furkan-Gulsen/golang-url-shortener -->
 
-<div style="display: flex; justify-content: space-between;">
-  <span>Hi, I’m Gerard!</span>
+<h2> Hello there, I'm Gerard <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="25px"></h2>
 
-  <!-- Icons gotten from https://www.svgrepo.com/vectors/linkedin/ -->
-  <div>
-    <a href="https://discord.com/users/255388221943447552">
-      <img align="right" alt="Gerard Portfolio" width="12px" src="https://raw.githubusercontent.com/braydonwang/braydonwang/main/discord.svg" />
-    </a>
-    <a href="www.linkedin.com/in/gerard-van-schie-6263b4215">
-      <img align="right" alt="Gerards LinkedIn" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />
-    </a>
-    <a href="mailto: gjvschie@outlook.com">
-      <img align="right" alt="Gerards Email" width="32px" src="https://raw.githubusercontent.com/braydonwang/braydonwang/main/mail.png" />
-    </a>
-  </div>
-</div>
+<img align="right" src="https://media2.giphy.com/media/zhYSVCirREeIZtONCI/giphy.gif" width='150'/> 
+
+[![Outlook](https://img.shields.io/badge/Outlook-0078D4?logo=gmail&logoColor=white)](mailto:GJvSchie@hotmail.com)
+[![Website](https://img.shields.io/badge/MySite-1a1b26?logo=data:image/svg+xml;base64,<BASE64_SVG>&logoColor=c0caf5)](#)
+
+[![Website](https://img.shields.io/badge/Website-CC5500?logo=&laColor=c0caf5)](https://gerardvschie.github.io)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/gerard-van-schie-6263b4215)
+[![Goodreads](https://img.shields.io/badge/Goodreads-372213?logo=goodreads&logoColor=fff)](https://www.goodreads.com/user/show/193452034-gerard)
+
+
+I build scalable systems, design cloud-native architectures, and explore AI-driven solutions. Passionate about microservices, DevOps, and distributed systems, I love tackling complex engineering challenges and sharing knowledge with the community.
+
+🌍 Based in Istanbul, but my code runs worldwide <br>
+☁️ Exploring Cloud Computing, AI, and high-performance architectures <br>
+🧠 Currently diving deep into LLMs, and Generative AI <br><br>
+
+
+<!-- Met horizontaal lijntje -->
+## Hi, I’m Gerard!
 
 
 ## What I'm passionate about
